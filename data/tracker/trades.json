@@ -69,5 +69,76 @@
   "cash_before_eur": 79.36,
   "cash_after_eur": 5.86,
   "adjustments": []
+ },
+ {
+  "date": "2026-12-14",
+  "locked": false,
+  "locked_at": null,
+  "reason": "Third decision moment (2nd portfolio review). Bureau Veritas (12.2%) and Mastercard (12.0%) had risen above the 12% single-stock limit through price gains. Minimal rebalance: sell 5 Bureau Veritas and 1 Mastercard to bring both back under 12%. Proceeds buy 1 Microsoft (about 17% below our purchase price and below the price at which our analysis said to add; kept to one share because the analysis has not yet been updated for the December news, and AI-linked stocks stay under 20%), and the remaining cash buys Unilever, a defensive euro stock with no currency fee. Any cash left buys whole Auto Partner shares, so the fund stays fully invested.",
+  "orders": [
+   {
+    "id": "BVI",
+    "side": "sell",
+    "shares": 5,
+    "px": 32.81,
+    "fx": 1.0,
+    "gross_eur": 164.05,
+    "fee_eur": 0.0,
+    "gain_eur": 18.78,
+    "tax_eur": 5.26,
+    "flow_eur": 158.79
+   },
+   {
+    "id": "MA",
+    "side": "sell",
+    "shares": 1,
+    "px": 661.33,
+    "fx": 0.929022668153103,
+    "gross_eur": 614.39,
+    "fee_eur": 3.07,
+    "gain_eur": 60.74,
+    "tax_eur": 17.01,
+    "flow_eur": 594.31
+   },
+   {
+    "id": "MSFT",
+    "side": "buy",
+    "shares": 1,
+    "px": 439.91,
+    "fx": 0.929022668153103,
+    "gross_eur": 408.69,
+    "fee_eur": 2.04,
+    "gain_eur": 0.0,
+    "tax_eur": 0.0,
+    "flow_eur": -410.73
+   },
+   {
+    "id": "UNA",
+    "side": "buy",
+    "shares": 6,
+    "px": 61.29,
+    "fx": 1.0,
+    "gross_eur": 367.74,
+    "fee_eur": 0.0,
+    "gain_eur": 0.0,
+    "tax_eur": 0.0,
+    "flow_eur": -367.74
+   },
+   {
+    "id": "APR",
+    "side": "buy",
+    "shares": 1,
+    "px": 28.3,
+    "fx": 0.22395914985106719,
+    "gross_eur": 6.34,
+    "fee_eur": 0.03,
+    "gain_eur": 0.0,
+    "tax_eur": 0.0,
+    "flow_eur": -6.37
+   }
+  ],
+  "cash_before_eur": 34.63,
+  "cash_after_eur": 2.89,
+  "adjustments": []
  }
 ]
