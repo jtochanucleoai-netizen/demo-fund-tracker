@@ -253,6 +253,38 @@
      "shares": "fill"
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "lock_after_utc": "2026-12-14T21:15:00Z",
+   "reason": "Third decision moment (2nd portfolio review). Bureau Veritas (12.2%) and Mastercard (12.0%) had risen above the 12% single-stock limit through price gains. Minimal rebalance: sell 5 Bureau Veritas and 1 Mastercard to bring both back under 12%. Proceeds buy 1 Microsoft (about 17% below our purchase price and below the price at which our analysis said to add; kept to one share because the analysis has not yet been updated for the December news, and AI-linked stocks stay under 20%), and the remaining cash buys Unilever, a defensive euro stock with no currency fee. Any cash left buys whole Auto Partner shares, so the fund stays fully invested.",
+   "orders": [
+    {
+     "id": "BVI",
+     "side": "sell",
+     "shares": 5
+    },
+    {
+     "id": "MA",
+     "side": "sell",
+     "shares": 1
+    },
+    {
+     "id": "MSFT",
+     "side": "buy",
+     "shares": 1
+    },
+    {
+     "id": "UNA",
+     "side": "buy",
+     "shares": "fill"
+    },
+    {
+     "id": "APR",
+     "side": "buy",
+     "shares": "fill"
+    }
+   ]
   }
  ]
 }
